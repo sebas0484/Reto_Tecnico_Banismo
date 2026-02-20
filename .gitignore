@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+/.gradle
+/.idea
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Others
+**/target/
+# Gradle
+.gradle/
+build/
+/.gradle
+/.idea
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Others
+**/target/
